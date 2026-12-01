@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EMI Calculator for Home &amp; Business Loans | Suraksha Finserv</title>
+  <meta name="description" content="Work out your monthly EMI for a home, car or business loan with our free EMI calculator." />
+  <link rel="canonical" href="https://sunny-kanlas.github.io/test-website-financial-institution/calculators.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="EMI Calculator for Home &amp; Business Loans | Suraksha Finserv" />
+  <meta property="og:description" content="Work out your monthly EMI for a home, car or business loan with our free EMI calculator." />
+  <meta property="og:url" content="https://sunny-kanlas.github.io/test-website-financial-institution/calculators.html" />
+  <meta property="og:image" content="https://sunny-kanlas.github.io/test-website-financial-institution/images/hero.svg" />
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sunny-kanlas.github.io/test-website-financial-institution/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "EMI calculator",
+      "item": "https://sunny-kanlas.github.io/test-website-financial-institution/calculators.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="Suraksha Finserv logo" width="32" height="32" /> Suraksha Finserv</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="loans.html">Loans</a>
+        <a href="insurance.html">Insurance</a>
+        <a href="investments.html">Investments</a>
+        <a href="tax-accounting.html">Tax &amp; GST</a>
+        <a href="calculators.html" aria-current="page">Calculators</a>
+        <a href="advisors-branches.html">Branches</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="container section page">
+<nav class="crumbs small" aria-label="Breadcrumb"><a href="index.html">Home</a> › Calculators</nav>
+<h1>EMI calculator</h1>
+<p class="lead">Enter the loan amount, interest rate and tenure. Results are estimates; your lender's figures may differ.</p>
+<h2>Loan EMI</h2>
+<form class="form" id="emi" onsubmit="return false">
+  <div class="field"><label for="amt">Loan amount (₹)</label><input id="amt" type="number" value="3000000" /></div>
+  <div class="field"><label for="rate">Interest rate (% per year)</label><input id="rate" type="number" step="0.05" value="8.75" /></div>
+  <div class="field"><label for="yrs">Tenure (years)</label><input id="yrs" type="number" value="20" /></div>
+  <p><strong>Monthly EMI: ₹<span id="out">–</span></strong></p>
+</form>
+<script>
+  (function () {
+    var f = document.getElementById('emi');
+    function calc() {
+      var p = +f.amt.value, r = +f.rate.value / 1200, n = +f.yrs.value * 12;
+      var emi = r ? p * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1) : p / n;
+      document.getElementById('out').textContent = isFinite(emi) ? Math.round(emi).toLocaleString('en-IN') : '–';
+    }
+    f.addEventListener('input', calc); calc();
+  })();
+</script>
+    </div>
+    <section class="container section cta">
+      <div>
+        <h2>Talk to an advisor</h2>
+        <p class="muted">Your first consultation is free and there is no obligation to buy anything.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact.html">Book a consultation</a>
+        <a class="btn btn-ghost" href="tel:+917314287352">Call +91 731 428 7352</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p class="small muted disclaimer">Mutual fund investments are subject to market risks; read all scheme-related documents carefully. Past performance is not an indicator of future returns. Insurance is the subject matter of solicitation. Loans are subject to the lender's approval and terms. Suraksha Finserv is a distributor and advisor, not a bank or lender.</p></div>
+    <div class="container footer-row">
+      <span>© 2026 Suraksha Finserv · Financial services, 204, Shekhar Central, Palasia Square, AB Road, Indore, Madhya Pradesh 452001 · <a href="tel:+917314287352">+91 731 428 7352</a></span>
+      <span class="muted small">Fictional business · test website for Reppoo SEO Strategy</span>
+    </div>
+  </footer>
+</body>
+</html>
