@@ -1,26 +1,12 @@
-# Suraksha Finserv
+# Sterling Financial Advisors
 
-> Financial services firm at Palasia Square, Indore, Madhya Pradesh. Loan advisory for home, business and loan-against-property; life and health insurance; mutual fund distribution; income tax filing and GST. Open Monday to Saturday.
+> CA & Tax Firm in Pune - Local advisor
 
-Suraksha Finserv is a financial services firm at Palasia, Indore, helping families and small businesses with home and business loans, insurance, mutual fund investments, income tax returns and GST.
+ICAI-registered partners, fixed-fee ITR filing, same-week loan document checks
 
-- Address: 204, Shekhar Central, Palasia Square, AB Road, Indore, Madhya Pradesh 452001, India
-- Phone: +91 731 428 7352
-- Hours: Mon–Sat 10:00–18:30
-- Services: Loans, insurance, mutual funds, income tax filing, GST registration and returns
-- Registrations: AMFI-registered mutual fund distributor; IRDAI-licensed insurance agency
-- Branches: Palasia (head office), Vijay Nagar
-- Founded: 2010
+- Address: 8 Karve Road, Kothrud, Pune, Maharashtra 411038, India
+- Phone: 9104108902
 
 ## Pages
 
-- [Home](https://sunny-kanlas.github.io/test-website-financial-institution/): Firm overview, services and FAQ
-- [About](https://sunny-kanlas.github.io/test-website-financial-institution/about.html): Team, registrations and how we are paid
-- [Loans](https://sunny-kanlas.github.io/test-website-financial-institution/loans.html): Loan advisory
-- [Insurance](https://sunny-kanlas.github.io/test-website-financial-institution/insurance.html): Insurance advisory
-- [Investments](https://sunny-kanlas.github.io/test-website-financial-institution/investments.html): Mutual fund and SIP services
-- [Tax & GST](https://sunny-kanlas.github.io/test-website-financial-institution/tax-accounting.html): Tax filing and GST fees
-- [Calculators](https://sunny-kanlas.github.io/test-website-financial-institution/calculators.html): EMI calculator
-- [Branches](https://sunny-kanlas.github.io/test-website-financial-institution/advisors-branches.html): Advisor profiles and branch addresses
-- [Contact](https://sunny-kanlas.github.io/test-website-financial-institution/contact.html): Phone, address and consultation form
-- [Blog](https://sunny-kanlas.github.io/test-website-financial-institution/blog.html): Money and tax guides
+- [Home page](https://sunny-kanlas.github.io/test-website-financial-institution/)
